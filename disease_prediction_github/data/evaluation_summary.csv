@@ -1,0 +1,13 @@
+Disease,Model,Accuracy,Precision,Recall,F1-Score,AUC
+❤️  Heart Disease,Logistic Regression,85.19%,0.862,0.852,0.852,0.899
+❤️  Heart Disease,SVM,81.48%,0.818,0.815,0.815,0.886
+❤️  Heart Disease,Random Forest,81.48%,0.818,0.815,0.815,0.866
+❤️  Heart Disease,XGBoost,81.48%,0.818,0.815,0.815,0.865
+🩸 Diabetes,Logistic Regression,70.78%,0.704,0.708,0.706,0.826
+🩸 Diabetes,SVM,83.77%,0.838,0.838,0.838,0.897
+🩸 Diabetes,Random Forest,86.36%,0.863,0.864,0.863,0.945
+🩸 Diabetes,XGBoost,88.31%,0.884,0.883,0.884,0.947
+🎗️  Breast Cancer,Logistic Regression,98.25%,0.982,0.982,0.982,0.995
+🎗️  Breast Cancer,SVM,98.25%,0.982,0.982,0.982,0.995
+🎗️  Breast Cancer,Random Forest,95.61%,0.956,0.956,0.956,0.994
+🎗️  Breast Cancer,XGBoost,95.61%,0.957,0.956,0.956,0.990

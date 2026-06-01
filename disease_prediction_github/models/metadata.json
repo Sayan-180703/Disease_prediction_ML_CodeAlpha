@@ -1,0 +1,344 @@
+{
+  "heart": {
+    "model_name": "Logistic Regression",
+    "accuracy": 85.19,
+    "target_names": [
+      "No Heart Disease",
+      "Heart Disease"
+    ],
+    "features": [
+      "age",
+      "sex",
+      "cp",
+      "trestbps",
+      "chol",
+      "fbs",
+      "restecg",
+      "thalach",
+      "exang",
+      "oldpeak",
+      "slope",
+      "ca",
+      "thal"
+    ],
+    "feature_ranges": {
+      "age": {
+        "min": 29.0,
+        "max": 77.0,
+        "mean": 54.43333333333333
+      },
+      "sex": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.6777777777777778
+      },
+      "cp": {
+        "min": 1.0,
+        "max": 4.0,
+        "mean": 3.174074074074074
+      },
+      "trestbps": {
+        "min": 94.0,
+        "max": 200.0,
+        "mean": 131.34444444444443
+      },
+      "chol": {
+        "min": 126.0,
+        "max": 564.0,
+        "mean": 249.65925925925927
+      },
+      "fbs": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.14814814814814814
+      },
+      "restecg": {
+        "min": 0.0,
+        "max": 2.0,
+        "mean": 1.0222222222222221
+      },
+      "thalach": {
+        "min": 71.0,
+        "max": 202.0,
+        "mean": 149.67777777777778
+      },
+      "exang": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.3296296296296296
+      },
+      "oldpeak": {
+        "min": 0.0,
+        "max": 6.2,
+        "mean": 1.05
+      },
+      "slope": {
+        "min": 1.0,
+        "max": 3.0,
+        "mean": 1.5851851851851853
+      },
+      "ca": {
+        "min": 0.0,
+        "max": 3.0,
+        "mean": 0.6703703703703704
+      },
+      "thal": {
+        "min": 3.0,
+        "max": 7.0,
+        "mean": 4.696296296296296
+      }
+    }
+  },
+  "diabetes": {
+    "model_name": "XGBoost",
+    "accuracy": 87.66,
+    "target_names": [
+      "Not Diabetic",
+      "Diabetic"
+    ],
+    "features": [
+      "Pregnancies",
+      "Glucose",
+      "BloodPressure",
+      "SkinThickness",
+      "Insulin",
+      "BMI",
+      "DiabetesPedigreeFunction",
+      "Age"
+    ],
+    "feature_ranges": {
+      "Pregnancies": {
+        "min": 0.0,
+        "max": 17.0,
+        "mean": 3.8450520833333335
+      },
+      "Glucose": {
+        "min": 44.0,
+        "max": 199.0,
+        "mean": 121.67708333333333
+      },
+      "BloodPressure": {
+        "min": 24.0,
+        "max": 122.0,
+        "mean": 72.38932291666667
+      },
+      "SkinThickness": {
+        "min": 7.0,
+        "max": 99.0,
+        "mean": 29.08984375
+      },
+      "Insulin": {
+        "min": 14.0,
+        "max": 846.0,
+        "mean": 141.75390625
+      },
+      "BMI": {
+        "min": 18.2,
+        "max": 67.1,
+        "mean": 32.434635416666666
+      },
+      "DiabetesPedigreeFunction": {
+        "min": 0.078,
+        "max": 2.42,
+        "mean": 0.47187630208333325
+      },
+      "Age": {
+        "min": 21.0,
+        "max": 81.0,
+        "mean": 33.240885416666664
+      }
+    }
+  },
+  "cancer": {
+    "model_name": "Logistic Regression",
+    "accuracy": 98.25,
+    "target_names": [
+      "Malignant",
+      "Benign"
+    ],
+    "features": [
+      "mean radius",
+      "mean texture",
+      "mean perimeter",
+      "mean area",
+      "mean smoothness",
+      "mean compactness",
+      "mean concavity",
+      "mean concave points",
+      "mean symmetry",
+      "mean fractal dimension",
+      "radius error",
+      "texture error",
+      "perimeter error",
+      "area error",
+      "smoothness error",
+      "compactness error",
+      "concavity error",
+      "concave points error",
+      "symmetry error",
+      "fractal dimension error",
+      "worst radius",
+      "worst texture",
+      "worst perimeter",
+      "worst area",
+      "worst smoothness",
+      "worst compactness",
+      "worst concavity",
+      "worst concave points",
+      "worst symmetry",
+      "worst fractal dimension"
+    ],
+    "feature_ranges": {
+      "mean radius": {
+        "min": 6.981,
+        "max": 28.11,
+        "mean": 14.127291739894552
+      },
+      "mean texture": {
+        "min": 9.71,
+        "max": 39.28,
+        "mean": 19.289648506151142
+      },
+      "mean perimeter": {
+        "min": 43.79,
+        "max": 188.5,
+        "mean": 91.96903339191564
+      },
+      "mean area": {
+        "min": 143.5,
+        "max": 2501.0,
+        "mean": 654.8891036906855
+      },
+      "mean smoothness": {
+        "min": 0.05263,
+        "max": 0.1634,
+        "mean": 0.0963602811950791
+      },
+      "mean compactness": {
+        "min": 0.01938,
+        "max": 0.3454,
+        "mean": 0.10434098418277679
+      },
+      "mean concavity": {
+        "min": 0.0,
+        "max": 0.4268,
+        "mean": 0.0887993158172232
+      },
+      "mean concave points": {
+        "min": 0.0,
+        "max": 0.2012,
+        "mean": 0.04891914586994728
+      },
+      "mean symmetry": {
+        "min": 0.106,
+        "max": 0.304,
+        "mean": 0.18116186291739894
+      },
+      "mean fractal dimension": {
+        "min": 0.04996,
+        "max": 0.09744,
+        "mean": 0.06279760984182776
+      },
+      "radius error": {
+        "min": 0.1115,
+        "max": 2.873,
+        "mean": 0.40517205623901575
+      },
+      "texture error": {
+        "min": 0.3602,
+        "max": 4.885,
+        "mean": 1.2168534270650264
+      },
+      "perimeter error": {
+        "min": 0.757,
+        "max": 21.98,
+        "mean": 2.8660592267135327
+      },
+      "area error": {
+        "min": 6.802,
+        "max": 542.2,
+        "mean": 40.337079086116
+      },
+      "smoothness error": {
+        "min": 0.001713,
+        "max": 0.03113,
+        "mean": 0.007040978910369069
+      },
+      "compactness error": {
+        "min": 0.002252,
+        "max": 0.1354,
+        "mean": 0.025478138840070295
+      },
+      "concavity error": {
+        "min": 0.0,
+        "max": 0.396,
+        "mean": 0.03189371634446397
+      },
+      "concave points error": {
+        "min": 0.0,
+        "max": 0.05279,
+        "mean": 0.011796137082601054
+      },
+      "symmetry error": {
+        "min": 0.007882,
+        "max": 0.07895,
+        "mean": 0.02054229876977153
+      },
+      "fractal dimension error": {
+        "min": 0.0008948,
+        "max": 0.02984,
+        "mean": 0.0037949038664323374
+      },
+      "worst radius": {
+        "min": 7.93,
+        "max": 36.04,
+        "mean": 16.269189806678387
+      },
+      "worst texture": {
+        "min": 12.02,
+        "max": 49.54,
+        "mean": 25.677223198594024
+      },
+      "worst perimeter": {
+        "min": 50.41,
+        "max": 251.2,
+        "mean": 107.26121265377857
+      },
+      "worst area": {
+        "min": 185.2,
+        "max": 4254.0,
+        "mean": 880.5831282952548
+      },
+      "worst smoothness": {
+        "min": 0.07117,
+        "max": 0.2226,
+        "mean": 0.13236859402460457
+      },
+      "worst compactness": {
+        "min": 0.02729,
+        "max": 1.058,
+        "mean": 0.25426504393673116
+      },
+      "worst concavity": {
+        "min": 0.0,
+        "max": 1.252,
+        "mean": 0.27218848330404216
+      },
+      "worst concave points": {
+        "min": 0.0,
+        "max": 0.291,
+        "mean": 0.11460622319859401
+      },
+      "worst symmetry": {
+        "min": 0.1565,
+        "max": 0.6638,
+        "mean": 0.2900755711775044
+      },
+      "worst fractal dimension": {
+        "min": 0.05504,
+        "max": 0.2075,
+        "mean": 0.0839458172231986
+      }
+    }
+  }
+}
